@@ -9,8 +9,4 @@ Stakeholder & Client Management
 Web, Mobile, SaaS & ERP Projects
 Digital Marketing, SEO & Performance Tracking
 Connect With Me
-LinkedIn:https://www.linkedin.com/in/harikrishnan-a-dpm/
-Portfolio:https://sites.google.com/view/harikrishnana/home/
-GitHub:https://github.com/HariVkm
-Open to Work | Open to Relocation | Available for Immediate Joining
 Driving Digital Innovation • Delivering Scalable Solutions
